@@ -1,0 +1,88 @@
+@media (max-width: 992px)
+{
+    .padd_col_res
+	{
+    	padding: 15px;
+	}
+
+	.about_section .about_img_2 
+	{
+    	margin: -90px 0 0 150px;
+	}
+
+	.about_section .about_img_3 
+	{
+    	margin: -175px 0 0 31px;
+	}
+
+	
+}
+
+@media (max-width: 767px)
+{
+	.book_bg, .about_img
+	{
+    	display: none;
+	}
+
+	#home-section-carousel .carousel-caption
+	{
+		bottom: 0px !important;
+	}
+
+	#home-section-carousel .carousel-indicators
+	{
+		bottom: 0px !important;
+	}
+
+	#home-section-carousel .carousel-caption h3
+	{
+		font-size: 15px;
+	}
+
+	#home-section-carousel .carousel-caption p
+	{
+		font-size: 10px;
+	}
+}
+
+@media (max-width: 1230px)
+{
+	.main-menu-container 
+    {
+    	display: none!important;
+    }
+
+    a.mob-menu-toggle 
+    {
+     	display: block !important;
+	}
+}
+
+/* CORRECCIÓN 4: Arregla el posicionamiento y desbordamiento del nombre seleccionado */
+
+/* El contenedor principal de Select2 en modo de selección única */
+.select2-container--default .select2-selection--single {
+    /* Forzamos la altura a la misma que el resto de .form-control (55px) para que el contenido quepa */
+    height: 55px !important;
+    position: relative;
+}
+
+/* El elemento que contiene el texto del barbero seleccionado */
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    /* Centra el texto verticalmente dentro de la caja */
+    line-height: 55px !important; 
+    /* Asegura el desbordamiento (esto puede ser opcional) */
+    overflow: hidden; 
+    /* Asegura el padding izquierdo para que no se pegue al borde */
+    padding-left: 15px !important;
+}
+
+/* Si el botón de la "X" para deseleccionar se sale, corrige su altura */
+.select2-container--default .select2-selection--single .select2-selection__clear {
+    line-height: 55px !important;
+    height: 55px !important; 
+    /* color y tamaño para hacerlo visible */
+    color: #fff !important; 
+    font-size: 20px !important;
+}
